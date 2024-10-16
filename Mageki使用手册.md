@@ -78,3 +78,5 @@ __解答以下问题的前提是您的游戏在配置Mageki之前能够正常运
   - 检查你的设备支不支持NFC (这决定了你能不能使用你的移动设备读卡，如果没有就别用NFC读卡)
   - 检查你的移动设备设置里Aime选项里是否正确填入卡号，或游戏device/aime.txt内是否为有效的aime号，例：Aime为20位数字且不能为3开头
   - 如果长按设置无反应，试试使用键盘上的Enter，此操作需要先确认游戏的device/aime.txt内是有效卡号
+### IOConfig.exe无法运行，要求Windows App Runtime 1.5
+  - 下载[__MS可再发行组件__](https://aka.ms/windowsappsdk/1.5/1.5.240802000/Microsoft.WindowsAppRuntime.Redist.1.5.zip)，并且安装其中的四个APPX文件。
