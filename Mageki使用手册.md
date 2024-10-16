@@ -76,6 +76,8 @@ __解答以下问题的前提是您的游戏在配置Mageki之前能够正常运
   - 如果长按设置无反应，试试使用键盘上的Enter，此操作需要先确认游戏的device/aime.txt内是有效卡号
 ### IOConfig.exe无法运行，要求Windows App Runtime 1.5
   - 下载[__MS可再发行组件__](https://aka.ms/windowsappsdk/1.5/1.5.240802000/Microsoft.WindowsAppRuntime.Redist.1.5.zip)，并且安装其中的四个APPX文件。
+### IOConfig.exe白屏，并且你已经安装好Windows App Runtime
+  - 首先请首先删除目录下的mu3input_config.json
 <br/>
 # 还搞不定怎么办
   - 请重新阅读上方教程
