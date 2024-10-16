@@ -37,7 +37,7 @@ path = MU3Input.dll
 [aimeio]
 path64 = MU3Input.dll
 ```
-3. Run __IOConfig.exe__ and configure it according to the __[IOConfig guide](https://github.com/Sanheiii/Mageki/wiki/ioconfig)__.
+3. Run __IOConfig.exe__ and configure it according to the __[IOConfig guide](https://github.com/Sanheiii/Mageki/wiki/IOConfig%E8%AF%B4%E6%98%8E)__.
 4. Step 3 is crucial. If you don't modify this file to match your device, you'll likely be back here reading this a second time.
 
 After successfully connecting to IO, the __Connect(连接)__ → __Status(状态)__ icon should display __Connected(已连接)__.  
