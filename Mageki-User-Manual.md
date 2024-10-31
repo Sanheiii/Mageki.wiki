@@ -5,6 +5,8 @@ Mageki can connect to [ongeki-io](https://github.com/Sanheiii/ongeki-io) using m
 Once the game is properly configured and running, you can proceed with the steps below.
 
 ### Important Notes:
+- Timeliness
+  - The content of this page may be slightly behind the Chinese version of the wiki, and the final meaning will be based on the Chinese version of the wiki.
 - Compatibility
   - This guide is only applicable to the configuration of [Mageki](https://github.com/Sanheiii/Mageki). Please do not use this guide for other controllers!!! —It's Useless.
 - Before Configuration
