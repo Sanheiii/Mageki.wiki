@@ -79,11 +79,16 @@ While in the game, click the __Settings__ button in Mageki to open the settings 
   - Check if your device supports NFC (this determines whether you can use your mobile device to read cards; if it doesn't, don't use NFC).
   - Ensure that the Aime number is correctly entered in your device settings and in the game's device/aime.txt file (Aime numbers should be 20 digits long and cannot start with a 3).
   - If long-pressing the settings button doesn't work, try pressing the Enter key on your keyboard. This requires first ensuring the Aime number in the game’s device/aime.txt file is valid.
-### IOConfig.exe won't run, requiring Windows App Runtime 1.5
-  - Download the [__Microsoft Redistributable Package__](https://aka.ms/windowsappsdk/1.5/1.5.240802000/Microsoft.WindowsAppRuntime.Redist.1.5.zip) and install the four APPX files.
+### IOConfig.exe Cannot Run, Requires Windows App Runtime 1.5
+  - Download the [__MS Redistributable Component__](https://aka.ms/windowsappsdk/1.5/1.5.240802000/Microsoft.WindowsAppRuntime.Redist.1.5.zip) and install the four APPX files within it.
+### You've Installed Windows App Runtime, but IOConfig.exe Shows a White Screen (Resolved) or Still Won't Work
+  - First, delete the `mu3input_config.json` file in the directory.
+  - Check if you are using the latest version; the latest Mageki update has resolved this issue.
+  - Try using the version with the `SelfContained` suffix.
 <br/>
 
 # Still can't figure it out?
   - Read the above guide again.
-  - Clearly list the issue and the configurations you've done so far. Stay calm and kindly ask for help in the group.
+  - Clearly list the issue and the configurations you've done so far. Stay calm and kindly ask for help in the QQ group.
+  - If you don’t have QQ, you can open an issue in this project. We support issues in both Chinese and English, but please first check that your question isn’t already answered in our Chinese wiki (as the English wiki may be slightly behind the Chinese one).
   - Check if you downloaded the correct software version. Make sure you downloaded the software from the links in this wiki and not from other sources like Google.
