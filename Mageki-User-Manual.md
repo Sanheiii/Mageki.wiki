@@ -87,6 +87,18 @@ While in the game, click the __Settings__ button in Mageki to open the settings 
   - Try using the version with the `SelfContained` suffix.
 <br/>
 
+# User-Reported Issues (Unverified)
+
+This section contains unverified issues reported by users. While the exact causes have not been investigated, these reports might be useful if you are encountering similar issues. If you have insights on these problems, please consider creating a new issue and sharing your solution.
+
+### Connecting to the Mageki Client with UDP Mode Gets Stuck on the Loading Screen (Cause Unknown) [**MAGEKI-ISSUE-26**](https://github.com/Sanheiii/Mageki/issues/26)
+- **Workaround**: Switch to TCP mode for connection and gameplay.
+
+### Game Fails to Load When Using Mageki's MU3Input.dll (Cause Unknown) [**MAGEKI-ISSUE-29**](https://github.com/Sanheiii/Mageki/issues/29)
+- **Workaround**: Completely remove all wireless connection options in IOConfig, keeping only the wired connection option.
+
+<br/>
+
 # Still can't figure it out?
   - Read the above guide again.
   - Clearly list the issue and the configurations you've done so far. Stay calm and kindly ask for help in the QQ group.
