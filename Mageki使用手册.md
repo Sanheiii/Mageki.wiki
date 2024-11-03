@@ -82,6 +82,16 @@ __解答以下问题的前提是您的游戏在配置Mageki之前能够正常运
   - 尝试使用带有SelfContained后缀的版本
 <br/>
 
+# 用户反馈的问题（未经验证的）
+
+ 此板块的内容并未经过验证，但可能对出现了类似情况的你可能非常有用，即使我们未调查清楚原因，如果您对这个有头绪，可以发起新的issue并说明解决方案。
+### 使用 udp 模式连接 Mageki 客户端会卡在启动中页面（未查明原因）[__MAGEKI-ISSUE-26__](https://github.com/Sanheiii/Mageki/issues/26)，
+  - 切换为 TCP 模式连接及游玩。
+### 不使用 MU3Input.dll 可以正常进入游戏，使用Mageki提供的 MU3Input.dll 会卡启动中 （未查明原因）[__MAGEKI-ISSUE-29__](https://github.com/Sanheiii/Mageki/issues/29)，
+  - 完全删除 IOConfig 中除有线连接之外的所有无线连接选项，或只保留有线连接。
+
+<br/>
+
 # 还搞不定怎么办
 
   - 请重新阅读上方教程
