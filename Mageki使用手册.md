@@ -9,7 +9,6 @@ Mageki可以使用移动设备来连接到[ongeki-io](https://github.com/Sanheii
 - 配置前悉知
   - 你在配置前必须绿网/进入动画界面，如果本来就进不去，配完肯定还是进不去哦
   - 我 __建议__ 使用原盘/纯净盘前来配置Mageki，如果你用的是比如专用操作台的懒人一件包，可能会因为某些神奇的问题无法正常配置/游玩
-  - 本wiki的阅读顺序为Mageki使用手册→IO Config，所有文意以中文版WIKI为准
 - 教程中的 [蓝字](https://sddt-dist.sys-all.xyz/145/app/SDDT_1.45.01_20240401114514_0.app)
   - 教程中的所有 [蓝字](https://sddt-dist.sys-all.xyz/145/app/SDDT_1.45.01_20240401114514_0.app) 都是可以 [点击](https://sddt-dist.sys-all.xyz/145/app/SDDT_1.45.01_20240401114514_0.app) 的，如果你Stuck在哪个步骤了，不妨按下这个神奇的蓝色按钮呢？
 - 必要性
@@ -77,7 +76,7 @@ __解答以下问题的前提是您的游戏在配置Mageki之前能够正常运
   - 如果长按设置无反应，试试使用键盘上的Enter，此操作需要先确认游戏的device/aime.txt内是有效卡号
 ### IOConfig.exe无法运行，要求Windows App Runtime 1.5
   - 下载[__MS可再发行组件__](https://aka.ms/windowsappsdk/1.5/1.5.240802000/Microsoft.WindowsAppRuntime.Redist.1.5.zip)，并且安装其中的四个APPX文件。
-  - 如果你的MS可再发行组件的APPX无法双击安装，那么表明你的MS Store出现问题，这不是我们侧的问题，建议百度/谷歌，我们不对此故障做出回答。
+  - 如果你的MS可再发行组件的APPX无法双击安装，那么表明你的MS Store出现问题，这不是我们侧的问题，建议百度/必应，我们不对此故障做出回答。
 ### 你已经安装好了WIndows App Runtime，但是IOConfig.exe白屏（已修复），或者还是打不开
   - 首先请删除目录下的mu3input_config.json
   - 检查版本是否为最新版，最新版Mageki已经修复了此问题
