@@ -81,6 +81,7 @@ While in the game, click the __Settings__ button in Mageki to open the settings 
   - If long-pressing the settings button doesn't work, try pressing the Enter key on your keyboard. This requires first ensuring the Aime number in the game’s device/aime.txt file is valid.
 ### IOConfig.exe Cannot Run, Requires Windows App Runtime 1.5
   - Download the [__MS Redistributable Component__](https://aka.ms/windowsappsdk/1.5/1.5.240802000/Microsoft.WindowsAppRuntime.Redist.1.5.zip) and install the four APPX files within it.
+  - If your MSIX component cannot be installed by double-clicking, it indicates an issue with your MS Store. This is not our problem, and we recommend searching for solutions on Google. We do not provide support for this issue.
 ### You've Installed Windows App Runtime, but IOConfig.exe Shows a White Screen (Resolved) or Still Won't Work
   - First, delete the `mu3input_config.json` file in the directory.
   - Check if you are using the latest version; the latest Mageki update has resolved this issue.
