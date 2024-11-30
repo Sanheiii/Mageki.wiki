@@ -1,6 +1,7 @@
 # IOConfig
 - IOConfig.exe is a configuration tool for [ongeki-io](https://github.com/Sanheiii/ongeki-io) and is distributed alongside it.
 - The content of this page may be slightly behind the Chinese version of the wiki, and the final meaning will be based on the Chinese version of the wiki.
+- The reading order of this wiki is as follows: Mageki User Manual → IO Config. You should read the Mageki User Manual first. All content is based on the Chinese version of the wiki.
 ## Control panel[手台]
 At the top of the software, there is a GUI-drawn control panel for testing whether corresponding functions are working properly.
 
