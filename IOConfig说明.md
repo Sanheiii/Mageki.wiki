@@ -1,5 +1,6 @@
 # IOConfig
 IOConfig.exe是用于配置[ongeki-io](https://github.com/Sanheiii/ongeki-io)的工具，并随其一同发布。
+- 本wiki的阅读顺序为Mageki使用手册→IO Config，您应先阅读Mageki使用手册，所有文意以中文版WIKI为准
 ## 手台
 软件上方是一个GUI绘制的手台，用于测试对应的功能是否正常工作
 ## 作用域
